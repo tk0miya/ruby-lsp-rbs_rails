@@ -5,7 +5,7 @@ AllCops:
     - "spec/test-app/**/*"
     - "vendor/bundle/**/*"
   NewCops: enable
-  TargetRubyVersion: 3.2
+  TargetRubyVersion: 3.3
 
 plugins:
   - rubocop-instance_variable_access
